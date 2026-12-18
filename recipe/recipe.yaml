@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.8.0"
+  version: "0.8.1"
   python_min: "3.10"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/b/booz-xform-jax/booz_xform_jax-${{ version }}.tar.gz
-  sha256: 237409f6ea70dea304a4dee5accd470c55d167568a1692afc2de1d2d4c461352
+  sha256: 776f241b6d8cd370983c78f1aa1fcab071d507543495baa93f529445cf057c0b
 
 build:
   number: 0
